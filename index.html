@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="referrer" content="no-referrer">
-    <link rel="canonical" href="https://forkphorus.github.io/sb-downloader/">
+    <link rel="canonical" href="https://github.com/Sailfish-Studio/sailfish-sbdl">
     <meta name="description" content="Download projects from Scratch. Supports Scratch 1 (sb), Scratch 2 (sb2), and Scratch 3 (sb3). Includes JavaScript API and CLI.">
     <title>.sb downloader</title>
     <style>
@@ -311,7 +311,7 @@
       <h2>Unshared projects</h2>
       <p>
         Unshared projects are no longer accessible using this tool due to Scratch API changes.
-        <a href="https://docs.turbowarp.org/unshared-projects">More information</a>.
+        <a href="https://github.com/Sailfish-Studio/sailfish-docs">More information</a>.
       </p>
 
       <h2>Legacy version of projects</h2>
@@ -342,7 +342,7 @@
 
       <h2>Code</h2>
       <p>
-        .sb downloader is <a href="https://github.com/forkphorus/sb-downloader">open source</a>.
+        .sb downloader is <a href="https://github.com/Sailfish-Studio/sailfish-sbdl">open source</a>.
         There is an easy-to-use API.
       </p>
 
@@ -360,8 +360,8 @@
     </main>
 
     <script type="module">
-      import JSZip from '@turbowarp/jszip';
-      import * as SBDL from './src/export-web.js';
+      import JSZip from '@sailfish/jszip';
+      import * as SBDL from './src/export-web.ts';
 
       window.SBDL = SBDL;
 
@@ -629,7 +629,7 @@
 
           let errorMessage = '❌ ';
           if (e && e.name === 'CanNotAccessProjectError') {
-            errorMessage += 'The project does not exist, the ID is invalid, or your network blocks turbowarp.org.';
+            errorMessage += 'The project does not exist, the ID is invalid, or your network blocks sailfish.studio.';
           } else {
             errorMessage += e;
           }

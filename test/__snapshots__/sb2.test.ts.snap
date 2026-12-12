@@ -1,0 +1,11 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`sb2 project from JSON 1`] = `
+{
+  "arrayBuffer": ArrayBuffer [SHA-256 dfbf64ea7412a343c22e79bbe5a374768202619945491fbb56b8dd0e1bf9eaae],
+  "title": "",
+  "type": "sb2",
+}
+`;
+
+exports[`sb2 with missing assets 1`] = `ArrayBuffer [SHA-256 b12b2949100417731c0467d0b2f3529abd8aba4866db36ceb00adeb7aa0c5ee2]`;

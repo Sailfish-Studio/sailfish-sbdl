@@ -7,36 +7,54 @@
     "scratch"
   ],
   "license": "MIT",
-  "main": "./lib/bundle-node.cjs",
-  "browser": "./lib/bundle-web.cjs",
-  "types": "./lib/types/downloader.d.ts",
+  "main": "./src/index.ts",
+  "module": "./src/export-web.ts",
+  "browser": "./src/export-web.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "browser": "./src/export-web.ts",
+      "import": "./src/index.ts",
+      "default": "./src/index.ts"
+    },
+    "./web": {
+      "types": "./src/export-web.ts",
+      "import": "./src/export-web.ts"
+    },
+    "./node": {
+      "types": "./src/export-node.ts",
+      "import": "./src/export-node.ts"
+    },
+    "./standalone": "./src/export-standalone.ts"
+  },
+  "files": [
+    "src",
+    "lib",
+    "LICENSE",
+    "README.md"
+  ],
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "vite build && vite build --config vite.standalone.config.ts",
     "preview": "vite preview",
-    "prepublishOnly": "rollup -c && tsc",
-    "test": "vitest run"
+    "prepublishOnly": "bun run build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
   },
   "bin": {
-    "sbdl": "./src/cli.js"
-  },
-  "directories": {
-    "test": "test"
+    "sbdl": "./src/cli.ts"
   },
   "dependencies": {
     "@sailfish/json": "github:Sailfish-Studio/sailfish-json#main",
     "@sailfish/jszip": "github:Sailfish-Studio/sailfish-jszip#main"
   },
   "devDependencies": {
-    "@rollup/plugin-commonjs": "^28.0.6",
-    "@rollup/plugin-node-resolve": "^16.0.1",
-    "@types/node": "^24.3.1",
-    "@vitejs/plugin-legacy": "^7.2.1",
-    "rollup": "^4.50.1",
-    "rollup-plugin-license": "^3.6.0",
-    "terser": "^5.44.0",
-    "typescript": "^5.9.2",
-    "vite": "^7.1.5",
-    "vitest": "^3.2.4"
-  }
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  },
+  "packageManager": "bun@1.4.5"
 }
