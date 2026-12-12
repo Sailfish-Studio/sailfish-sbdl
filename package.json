@@ -24,8 +24,8 @@
     "test": "test"
   },
   "dependencies": {
-    "@sailfish/json": "workspace:*",
-    "@sailfish/jszip": "workspace:*"
+    "@sailfish/json": "github:Sailfish-Studio/sailfish-json#main",
+    "@sailfish/jszip": "github:Sailfish-Studio/sailfish-jszip#main"
   },
   "devDependencies": {
     "@rollup/plugin-commonjs": "^28.0.6",
