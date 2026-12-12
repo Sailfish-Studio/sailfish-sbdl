@@ -1,5 +1,5 @@
-import JSZip from '@turbowarp/jszip';
-import * as ExtendedJSON from '@turbowarp/json';
+import JSZip from '@sailfish/jszip';
+import * as ExtendedJSON from '@sailfish/json';
 import {AbortError, CanNotAccessProjectError, HTTPError} from './errors.js';
 import fetchAsset from './fetch-asset.js';
 import fetchAsArrayBufferWithProgress from './fetch-with-progress.js';

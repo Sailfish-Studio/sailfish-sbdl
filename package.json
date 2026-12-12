@@ -24,8 +24,8 @@
     "test": "test"
   },
   "dependencies": {
-    "@turbowarp/json": "^0.1.2",
-    "@turbowarp/jszip": "^3.12.0"
+    "@sailfish/json": "workspace:*",
+    "@sailfish/jszip": "workspace:*"
   },
   "devDependencies": {
     "@rollup/plugin-commonjs": "^28.0.6",
